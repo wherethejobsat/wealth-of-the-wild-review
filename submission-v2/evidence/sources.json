@@ -1,0 +1,65 @@
+{
+  "source": "Bureau of Labor Statistics, Quarterly Census of Employment and Wages (QCEW)",
+  "population": "U.S. private-sector covered employment. Jobs at covered establishments, all occupations; not unique workers, not the self-employed creator population.",
+  "csv_template": "https://data.bls.gov/cew/data/api/{year}/{quarter}/area/US000.csv",
+  "layout_url": "https://www.bls.gov/cew/about-data/downloadable-file-layouts/quarterly/naics-based-quarterly-layout.htm",
+  "csv_access_url": "https://www.bls.gov/cew/additional-resources/open-data/csv-data-slices.htm",
+  "ownership_url": "https://www.bls.gov/cew/classifications/ownerships/ownership-titles.htm",
+  "aggregation_url": "https://www.bls.gov/cew/classifications/aggregation/agg-level-titles.htm",
+  "industry_titles_url": "https://www.bls.gov/cew/classifications/industry/industry-titles.htm",
+  "coverage_url": "https://www.bls.gov/cew/overview.htm",
+  "filter": {
+    "area_fips": "US000",
+    "own_code": "5",
+    "size_code": "0",
+    "aggregation": "18 for six-digit industries; 16 for 7111; 11 for private total industry 10"
+  },
+  "selection_rationale": "Software, visual design, audiovisual production, live performance; fixed before examining results. Not an AI-exposure ranking, causal control group, or sum of the game-creator workforce.",
+  "industries": [
+    {
+      "label": "Software publishers",
+      "naics_2022": "513210",
+      "naics_2017": "511210",
+      "scope": "Software publishing, including but broader than games, all occupations. BLS conversion workbook marks this DIRECT, not DIRECT+. QCEW adopted the new code in 2022 Q1."
+    },
+    {
+      "label": "Graphic design services",
+      "naics_2022": "541430",
+      "naics_2017": "541430",
+      "scope": "Establishments providing graphic design services, not all graphic designers across industries."
+    },
+    {
+      "label": "Motion picture and video production",
+      "naics_2022": "512110",
+      "naics_2017": "512110",
+      "scope": "Production establishments, not the whole motion-picture/video industry or all audiovisual workers."
+    },
+    {
+      "label": "Performing arts companies",
+      "naics_2022": "7111",
+      "naics_2017": "7111",
+      "scope": "Theater, dance, musical groups/artists, other performing arts companies. Not spectator sports or all arts/entertainment."
+    },
+    {
+      "label": "Total private employment",
+      "code": "10",
+      "scope": "National private covered benchmark, not a creative industry."
+    }
+  ],
+  "game_creation_connection": {
+    "url": "https://www.bls.gov/ooh/arts-and-design/multimedia-artists-and-animators.htm",
+    "sections": [
+      "What They Do",
+      "Work Environment"
+    ],
+    "basis": "BLS describes animators working on video games and films, and identifies software publishing and motion picture/video industries among employers. This documents overlapping creative work, not an estimate of game-specific employment."
+  },
+  "smoothing": "Mean three monthly counts per complete quarter; trailing mean of four complete consecutive quarters; 100 * (rolling / 2022 annual average - 1). No official seasonal adjustment.",
+  "missingness": "Disclosure N or absent monthly values -> missing quarterly value; no zero substitution or forward fill; complete windows only.",
+  "files": {
+    "selected_source_rows.csv": "145 selected official rows, original classification identifiers and three monthly employment counts. Download URLs and original full-file hashes are in download_metadata.json.",
+    "quarterly_employment.csv": "Monthly inputs, actual quarter means, rolling means, 2022 baselines, displayed changes, actual-quarter YoY.",
+    "endpoint_table.csv": "Latest common complete window and latest-quarter checks, plus 2019 comparisons.",
+    "classification_check.json": "Selected evidence extracted from BLS naics2022.xls."
+  }
+}

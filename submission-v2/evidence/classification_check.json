@@ -1,0 +1,26 @@
+{
+  "source_url": "https://data.bls.gov/cew/apps/bls_naics/naics2022.zip",
+  "member": "naics2022.xls",
+  "sheet": "Fresh Template",
+  "software_conversion": [
+    "DIRECT",
+    511210.0,
+    "Software Publishers",
+    513210.0,
+    "Software Publishers",
+    ""
+  ],
+  "unchanged_six_digit_codes": [
+    541430,
+    512110,
+    711110,
+    711120,
+    711130,
+    711190
+  ],
+  "check": "No revisions to these other selected codes appear in the BLS 2022 revision table. 7111 consists of these four six-digit performing-arts components.",
+  "qcew_effective_period": "2022 Q1",
+  "effective_period_source": "https://www.bls.gov/cew/classifications/industry/naics-2022.htm",
+  "source_zip_sha256": "b655591b579243489e337aebebd0473f83da9bf145c865a074ae14e069fb155a",
+  "checked_utc": "2026-10-01"
+}

@@ -1,0 +1,66 @@
+{
+  "checked_on": "2026-09-30",
+  "creative_experiment": {
+    "kind": "published experimental point estimates",
+    "authors": "Anil R. Doshi and Oliver P. Hauser",
+    "title": "Generative AI enhances individual creativity but reduces the collective diversity of novel content",
+    "publication": "Science Advances 10(28), eadn5290, July 12, 2024",
+    "doi": "10.1126/sciadv.adn5290",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11244532/",
+    "version": "Published article, not the December 2023 preprint",
+    "sample": "293 eight-sentence stories by UK Prolific participants; 600 separate evaluators; 3519 evaluations. Not a sample of professional writers or game developers.",
+    "observation_period": "One experimental writing session per writer. Calendar collection dates are not specified in the main article's methods; no time-series claim is made.",
+    "treatment": "Randomized access to zero, one, or up to five GPT-4 starting ideas. Access is not the number actually requested.",
+    "baseline": "Human-only assigned condition",
+    "novelty_definition": "Average of three 1-9 ratings: novel, original, and rare. Coefficients are changes in index points, not percentage-point changes.",
+    "transformation": "Direct transcription of reported regression coefficients; no microdata re-estimation, normalization, weighting, or inferred confidence intervals.",
+    "rows": [
+      {
+        "metric": "novelty",
+        "condition": "1 idea available",
+        "estimate": 0.207,
+        "unit": "novelty-index points",
+        "p": "0.021",
+        "source_locator": "Results: Baseline versus generative AI conditions; Fig. 2A; Table S3"
+      },
+      {
+        "metric": "novelty",
+        "condition": "Up to 5 ideas",
+        "estimate": 0.311,
+        "unit": "novelty-index points",
+        "p": "<0.001",
+        "source_locator": "Results: Baseline versus generative AI conditions; Fig. 2A; Table S3"
+      },
+      {
+        "metric": "similarity",
+        "condition": "1 idea available",
+        "estimate": 0.871,
+        "unit": "cosine-similarity points on 0-100 scale",
+        "p": "<0.001",
+        "source_locator": "Results: Similarity of stories; Fig. 4B; Table S11"
+      },
+      {
+        "metric": "similarity",
+        "condition": "Up to 5 ideas",
+        "estimate": 0.718,
+        "unit": "cosine-similarity points on 0-100 scale",
+        "p": "0.003",
+        "source_locator": "Results: Similarity of stories; Fig. 4B; Table S11"
+      }
+    ],
+    "similarity_definition": "Cosine similarity of a story's embedding to the average embedding of all other stories in the same condition, multiplied by 100. Not similarity to the AI prompt."
+  },
+  "commission_model": {
+    "kind": "constructed per-commission accounting",
+    "revenue": 100,
+    "manual_cost": 80,
+    "other_cost_with_tool": 40,
+    "provider_real_cost": 10,
+    "fees_shown": [
+      15,
+      35
+    ],
+    "units": "invented coins per completed commission",
+    "scope": "Equal quality, one completed commission, no additional fixed/setup costs. Creator remainder is after stated costs; provider remainder is after real tool cost. No worker headcount, household income distribution, or NPC account is estimated."
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "contract": {
+    "area_fips": "US000",
+    "own_code": "5",
+    "size_code": "0",
+    "start": "2019 Q1",
+    "baseline": "2022 annual average",
+    "smoothing": "mean of four complete consecutive quarterly averages",
+    "industries": {
+      "software": [
+        "Software publishers",
+        "513210",
+        "511210",
+        "18"
+      ],
+      "design": [
+        "Graphic design services",
+        "541430",
+        "541430",
+        "18"
+      ],
+      "film": [
+        "Motion picture and video production",
+        "512110",
+        "512110",
+        "18"
+      ],
+      "performance": [
+        "Performing arts companies",
+        "7111",
+        "7111",
+        "16"
+      ],
+      "private": [
+        "Total private employment",
+        "10",
+        "10",
+        "11"
+      ]
+    }
+  },
+  "retrieved_utc": "2026-10-01T00:50:09.419290+00:00",
+  "latest_published_slice": "2026 Q1",
+  "availability_probes": [
+    {
+      "period": "2026 Q4",
+      "url": "https://data.bls.gov/cew/data/api/2026/4/area/US000.csv",
+      "status": 404
+    },
+    {
+      "period": "2026 Q3",
+      "url": "https://data.bls.gov/cew/data/api/2026/3/area/US000.csv",
+      "status": 404
+    },
+    {
+      "period": "2026 Q2",
+      "url": "https://data.bls.gov/cew/data/api/2026/2/area/US000.csv",
+      "status": 404
+    },
+    {
+      "period": "2026 Q1",
+      "url": "https://data.bls.gov/cew/data/api/2026/1/area/US000.csv",
+      "status": 200
+    }
+  ],
+  "release_calendar_url": "https://www.bls.gov/cew/release-calendar.htm",
+  "latest_release_date": "2026-08-28",
+  "release_status": "2026 Q1 preliminary; 2025 and earlier final",
+  "downloads": [
+    {
+      "period": "2019 Q1",
+      "url": "https://data.bls.gov/cew/data/api/2019/1/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:07.213848+00:00",
+      "bytes": 915940,
+      "sha256_full_csv": "7e3acf8e59b396b9e5981469b1139bef262f601408d945058115f033af5b628f"
+    },
+    {
+      "period": "2019 Q2",
+      "url": "https://data.bls.gov/cew/data/api/2019/2/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:07.121758+00:00",
+      "bytes": 909883,
+      "sha256_full_csv": "9b4d991e9b097745f075b2de82c0ad0f0ef1459c7dc6a48b583f7d6c24fecc69"
+    },
+    {
+      "period": "2019 Q3",
+      "url": "https://data.bls.gov/cew/data/api/2019/3/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:07.107033+00:00",
+      "bytes": 908733,
+      "sha256_full_csv": "9967bba5652f0e66286eafd51850c5e31c27d69063919414acb330095674e5dc"
+    },
+    {
+      "period": "2019 Q4",
+      "url": "https://data.bls.gov/cew/data/api/2019/4/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:07.394869+00:00",
+      "bytes": 910107,
+      "sha256_full_csv": "068f53e02e510d10b05bb14601dfa0198e48a3edc0108d6b6da441e0340747f2"
+    },
+    {
+      "period": "2020 Q1",
+      "url": "https://data.bls.gov/cew/data/api/2020/1/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:07.323015+00:00",
+      "bytes": 917191,
+      "sha256_full_csv": "033fa6105773bb024936643d79010a6c5e3f71ca7ef1ec6b572b1b6603860416"
+    },
+    {
+      "period": "2020 Q2",
+      "url": "https://data.bls.gov/cew/data/api/2020/2/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:07.463413+00:00",
+      "bytes": 939794,
+      "sha256_full_csv": "9603ce4573d368460e0cdf6d98df7a44885e60cdfb7a6c11b22c874bd6d79164"
+    },
+    {
+      "period": "2020 Q3",
+      "url": "https://data.bls.gov/cew/data/api/2020/3/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:07.671856+00:00",
+      "bytes": 934050,
+      "sha256_full_csv": "54936e7612edd9e4c82106af328494e0734b1fe831c028a7b24cafb1fa1bd8d6"
+    },
+    {
+      "period": "2020 Q4",
+      "url": "https://data.bls.gov/cew/data/api/2020/4/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:07.756624+00:00",
+      "bytes": 927336,
+      "sha256_full_csv": "11a524f90f634d570d4bc57dcf459a36f31ad90b7e900cfcfe89d0250fcbe2b3"
+    },
+    {
+      "period": "2021 Q1",
+      "url": "https://data.bls.gov/cew/data/api/2021/1/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:07.715164+00:00",
+      "bytes": 933072,
+      "sha256_full_csv": "7b945dbd45ab47108f42fdb7bd8ef18d032524735379ff856774d3c2a0d895b5"
+    },
+    {
+      "period": "2021 Q2",
+      "url": "https://data.bls.gov/cew/data/api/2021/2/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:07.901552+00:00",
+      "bytes": 918680,
+      "sha256_full_csv": "4b8b52cfcb65e9e0f3e22c42a683ba0c8bede7b1017da6c974ed9b946b084923"
+    },
+    {
+      "period": "2021 Q3",
+      "url": "https://data.bls.gov/cew/data/api/2021/3/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:07.968990+00:00",
+      "bytes": 914956,
+      "sha256_full_csv": "c637cb59ba9b00c6cb7c820c86e2ea19c314df8a195ef8e5530f729c8fd10467"
+    },
+    {
+      "period": "2021 Q4",
+      "url": "https://data.bls.gov/cew/data/api/2021/4/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:08.011970+00:00",
+      "bytes": 912470,
+      "sha256_full_csv": "27cbe866fd0fb3767134f67530c5647410c3de985754e3a39705bb71bcb343c0"
+    },
+    {
+      "period": "2022 Q1",
+      "url": "https://data.bls.gov/cew/data/api/2022/1/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:08.110049+00:00",
+      "bytes": 886811,
+      "sha256_full_csv": "e55ab932aefb17077d42793c55403f65a6f576690623e3f301326539245f14a6"
+    },
+    {
+      "period": "2022 Q2",
+      "url": "https://data.bls.gov/cew/data/api/2022/2/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:08.204278+00:00",
+      "bytes": 887921,
+      "sha256_full_csv": "06700964ebdcce974a4ea02bf611c6d729290bfdc972cf8a7fb71bc80298d40f"
+    },
+    {
+      "period": "2022 Q3",
+      "url": "https://data.bls.gov/cew/data/api/2022/3/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:08.316681+00:00",
+      "bytes": 888582,
+      "sha256_full_csv": "49512509b135939140259b381915b96255813c2201844c9f4c616429edbbd16d"
+    },
+    {
+      "period": "2022 Q4",
+      "url": "https://data.bls.gov/cew/data/api/2022/4/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:08.288090+00:00",
+      "bytes": 882119,
+      "sha256_full_csv": "d110d9c718f864457f0fe46cffd436d1b8074ca09df0203182dd45cb4411e7f9"
+    },
+    {
+      "period": "2023 Q1",
+      "url": "https://data.bls.gov/cew/data/api/2023/1/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:08.605162+00:00",
+      "bytes": 915838,
+      "sha256_full_csv": "e5e949c1bac0a3b5cee77c8bfc2f532ca4a55a0e856d3a30969772e9819d4b39"
+    },
+    {
+      "period": "2023 Q2",
+      "url": "https://data.bls.gov/cew/data/api/2023/2/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:08.578352+00:00",
+      "bytes": 918007,
+      "sha256_full_csv": "4167931cebce64cce96e0f3c9e6803af146cb4a4144498139cb2d7229d4876fe"
+    },
+    {
+      "period": "2023 Q3",
+      "url": "https://data.bls.gov/cew/data/api/2023/3/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:08.527134+00:00",
+      "bytes": 919271,
+      "sha256_full_csv": "dcc9b4435fd1ebc9228870abdb8b444beef45d4044ed04326f922b93a7179b4d"
+    },
+    {
+      "period": "2023 Q4",
+      "url": "https://data.bls.gov/cew/data/api/2023/4/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:08.877634+00:00",
+      "bytes": 907865,
+      "sha256_full_csv": "f1b836dd637b103effb5113f07172ace092a0b0a450dc34d9fd2e5b795d1a103"
+    },
+    {
+      "period": "2024 Q1",
+      "url": "https://data.bls.gov/cew/data/api/2024/1/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:08.813024+00:00",
+      "bytes": 916640,
+      "sha256_full_csv": "f8a0856596e6c4500941f0890a5911cb04b3afee9938412ede060861cc32c669"
+    },
+    {
+      "period": "2024 Q2",
+      "url": "https://data.bls.gov/cew/data/api/2024/2/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:08.922641+00:00",
+      "bytes": 912541,
+      "sha256_full_csv": "8176e8582ff82e36721c6ae1a13ad3cb556a4e50a35f1b6695a939c75a6d9d41"
+    },
+    {
+      "period": "2024 Q3",
+      "url": "https://data.bls.gov/cew/data/api/2024/3/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:09.095637+00:00",
+      "bytes": 910900,
+      "sha256_full_csv": "5b91526ef2da780c5cd46afd2bfe0d860f07b1fa7734ab4f2de40d380930260c"
+    },
+    {
+      "period": "2024 Q4",
+      "url": "https://data.bls.gov/cew/data/api/2024/4/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:09.128402+00:00",
+      "bytes": 911661,
+      "sha256_full_csv": "67dfd608cbcedccd9c1a7b5eeb7fa11a5f4f05819f855f3ca990f4faeae3f1d3"
+    },
+    {
+      "period": "2025 Q1",
+      "url": "https://data.bls.gov/cew/data/api/2025/1/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:09.156514+00:00",
+      "bytes": 914014,
+      "sha256_full_csv": "145d4e67231f2bdbb02dae1a2dc51a00439a67adc3f5daf439dc2f97b5f53768"
+    },
+    {
+      "period": "2025 Q2",
+      "url": "https://data.bls.gov/cew/data/api/2025/2/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:09.388448+00:00",
+      "bytes": 910302,
+      "sha256_full_csv": "4d48dd544063899bda2de6c209340f2e2605c899e6a0504dbd5a0f432fddd640"
+    },
+    {
+      "period": "2025 Q3",
+      "url": "https://data.bls.gov/cew/data/api/2025/3/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:09.414814+00:00",
+      "bytes": 910517,
+      "sha256_full_csv": "f5a489f67d25aa31621e7c62c922cb2a5dbf0ec426d05afe484e5cafa56f0720"
+    },
+    {
+      "period": "2025 Q4",
+      "url": "https://data.bls.gov/cew/data/api/2025/4/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:09.358055+00:00",
+      "bytes": 910900,
+      "sha256_full_csv": "d9520a38b22eba43ff4a36d60440526ab8e21c3a295432ed726e953f78ae528e"
+    },
+    {
+      "period": "2026 Q1",
+      "url": "https://data.bls.gov/cew/data/api/2026/1/area/US000.csv",
+      "retrieved_utc": "2026-10-01T00:50:06.836430+00:00",
+      "bytes": 915243,
+      "sha256_full_csv": "01fcd2cdd86f66d70b569286c5a88bc8558b05dc66bdb7470963e59ac173c3a8"
+    }
+  ],
+  "selected_rows_sha256": "1be850bdc896369196feafd21090dc62576ac01747cba83aec451ef2b08c32c2"
+}

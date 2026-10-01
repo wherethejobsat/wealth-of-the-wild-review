@@ -1,0 +1,166 @@
+{
+  "capture": "Actual UI, authored policy; logical clock advanced in 1800 steps of 0.05 seconds.",
+  "scripted": true,
+  "config": {
+    "seconds": 90,
+    "step": 0.05,
+    "machineAt": 30,
+    "machineEvery": 4,
+    "vatSeconds": 6,
+    "tunedSeconds": 2,
+    "gatherSeconds": 2,
+    "capacity": 4,
+    "stockCap": 8,
+    "speed": 14
+  },
+  "receipt": {
+    "delivered": 7,
+    "red": 4,
+    "blue": 3,
+    "gathered": 3,
+    "supplied": 24,
+    "crafted": 18,
+    "rawLeft": 8,
+    "readyLeft": 7,
+    "cargoLeft": 4,
+    "lost": 0,
+    "overflow": 8,
+    "upgrade": "vat",
+    "seconds": 90,
+    "vatBusy": 57,
+    "moving": 80
+  },
+  "queueSnapshots": [
+    {
+      "t": 5,
+      "raw": 0,
+      "ready": 0,
+      "delivered": 0
+    },
+    {
+      "t": 10,
+      "raw": 0,
+      "ready": 0,
+      "delivered": 0
+    },
+    {
+      "t": 15,
+      "raw": 0,
+      "ready": 0,
+      "delivered": 0
+    },
+    {
+      "t": 20,
+      "raw": 0,
+      "ready": 0,
+      "delivered": 0
+    },
+    {
+      "t": 25,
+      "raw": 2,
+      "ready": 0,
+      "delivered": 0
+    },
+    {
+      "t": 30,
+      "raw": 3,
+      "ready": 1,
+      "delivered": 0
+    },
+    {
+      "t": 35,
+      "raw": 4,
+      "ready": 2,
+      "delivered": 0
+    },
+    {
+      "t": 40,
+      "raw": 5,
+      "ready": 3,
+      "delivered": 0
+    },
+    {
+      "t": 45,
+      "raw": 6,
+      "ready": 4,
+      "delivered": 0
+    },
+    {
+      "t": 50,
+      "raw": 8,
+      "ready": 0,
+      "delivered": 0
+    },
+    {
+      "t": 55,
+      "raw": 7,
+      "ready": 3,
+      "delivered": 4
+    },
+    {
+      "t": 60,
+      "raw": 7,
+      "ready": 5,
+      "delivered": 4
+    },
+    {
+      "t": 65,
+      "raw": 6,
+      "ready": 5,
+      "delivered": 4
+    },
+    {
+      "t": 70,
+      "raw": 8,
+      "ready": 7,
+      "delivered": 4
+    },
+    {
+      "t": 75,
+      "raw": 8,
+      "ready": 8,
+      "delivered": 7
+    },
+    {
+      "t": 80,
+      "raw": 8,
+      "ready": 8,
+      "delivered": 7
+    },
+    {
+      "t": 85,
+      "raw": 6,
+      "ready": 5,
+      "delivered": 7
+    },
+    {
+      "t": 90,
+      "raw": 8,
+      "ready": 7,
+      "delivered": 7
+    }
+  ],
+  "cargo": [
+    {
+      "kind": "cloth",
+      "color": "red"
+    },
+    {
+      "kind": "cloth",
+      "color": "red"
+    },
+    {
+      "kind": "cloth",
+      "color": "red"
+    },
+    {
+      "kind": "cloth",
+      "color": "red"
+    }
+  ],
+  "processing": {
+    "color": "blue",
+    "remaining": 0.6999999999999988,
+    "duration": 2
+  }
+}
